@@ -20,6 +20,7 @@ def main() -> None:
 
     password = generate_password(length)
     print("Generated password:", password)
+    print("Thanku")
 
 
 if __name__ == "__main__":
